@@ -35,6 +35,7 @@
 | Doom | Yes | Yes | Super Nintendo |
 | Dragon's Lair Trilogy Box Set | yes | yes | Nintendo Switch |
 | DragonBall Kart | no | no | N64 |
+| DragonBall Z Sparking Zero | Yes | Yes | Xbox Series |
 | Dream Passport Premier | no | no | Sega Dreamcast |
 | Driver | yes | yes | PS1 |
 | Duke Nukem Zero Hour | no | no | N64 |
@@ -147,6 +148,7 @@
 | The Legend of Zelda Link's Awakening | no | no | Nintendo Switch |
 | The Legend of Zelda: Breath of the Wild | No | No | Nintendo Switch |
 | The Legend of Zelda: Echos of Wisdom | yes | yes | Nintendo Switch |
+| The Legend of Zelda: Ocarina of Time Remastered | Yes | Yes | Switch 2 |
 | The Legend of Zelda: Tears of the Kingdom | yes | yes | Nintendo Switch |
 | The Lord of the Rings Aragorn's Quest | yes | yes | Wii |
 | The Next Tetris | yes | yes | PS1 |
