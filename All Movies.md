@@ -1141,6 +1141,7 @@
 | The 6th Day | DVD |
 | The Addams Family (Animated/CG) | Blu-Ray |
 | The Adventures of TINTIN | DVD |
+| The African Queen | Blu-Ray |
 | The Amateurs | DVD |
 | The Amazing Spider-Man 1 and 2 | DVD |
 | The Americanization of Emily | DVD |
@@ -1265,6 +1266,7 @@
 | The Invisible Man Complete Legacy Collection | DVD |
 | The Iron Giant | DVD |
 | The Island | DVD |
+| The Jane Austin Book Club | DVD |
 | The Jerk | DVD |
 | The Jewel in the Crown | DVD |
 | The Joy Luck Club | Blu-Ray |

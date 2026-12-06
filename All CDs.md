@@ -1,6 +1,7 @@
 
 | Title | Artist |
 | ----- | ------ |
+| 1 | The Beatles |
 | 7 | S Club 7 |
 | 1989 | Taylor Swift |
 | #1's | Mariah Carey |
@@ -237,6 +238,8 @@
 | Garbage | Garbage |
 | Garden State (Music From The Motion Picture) | Various |
 | Garfield Am I Cool Or What? | Various |
+| Garth Brooks | Garth Brooks |
+| Garth Brooks and the Magic of Christmas | Garth Brooks |
 | Gaslighter | Dixie Chicks |
 | German Beer Drinking Songs | Gerhard Scholz Band |
 | Ghost World (Original Motion Picture Soundtrack) | Various |
@@ -257,6 +260,7 @@
 | Greatest Hits | Aerosmith |
 | Greatest Hits | Willie Nelson |
 | Greatest Hits | Eurythmics |
+| Greatest Hits - Chapter One | Backstreet Boys |
 | Grooves Volume Eleven | Various |
 | Grosse Pointe Blank (More Music From The Film) | Various |
 | Grosse Pointe Blank Soundtrack | Various |
@@ -402,6 +406,7 @@
 | Nightshades | Cobra Starship |
 | Nirvana | Nirvana |
 | No Boundaries (A Benefit For The Kosovar Refugees) | Various |
+| No Fences | Garth Brooks |
 | No Strings Attached | NSYNC |
 | No. 10, Upping St. | Big Audio Dynamite |
 | nomads indians saints | Indigo Girls |
@@ -490,6 +495,7 @@
 | Rockferry | Duffy |
 | Romeo Must Die | Various |
 | Romy And Michele's High School Reunion (Original Soundtrack) | Various |
+| Ropin The Wind | Garth Brooks |
 | Rufus Wainwright | Rufus Wainwright |
 | Running With Scissors | Weird Al Yankovic |
 | S Club | S Club 7 |
@@ -503,6 +509,7 @@
 | Seattle Supersonics | The Presidents of the United States of America |
 | Sentimental Journeys | Emmy Rossum |
 | Sesame Street: Bert And Ernie's Greatest Hits | Bert & Ernie |
+| Sevens | Garth Brooks |
 | Sex And The City (Music From The HBO Series) | Various |
 | Sgt. Pepper's Lonely Hearts Club Band | The Beatles |
 | Shadow Of The Beast - The Soundtracks | David Whittaker, Tim & Lee Wright |
@@ -594,6 +601,7 @@
 | The Bodyguard (Original Soundtrack Album) | Whitney Houston |
 | The Book Of Mormon (Original Broadway Cast Recording) | Trey Parker, Robert Lopez, Matt Stone |
 | The Burlington Northern | Tom Daily |
+| The Chase | Garth Brooks |
 | The Chronicles of Narnia: Prince Caspian Abridged | Various |
 | The Chronicles Of Riddick (Original Motion Picture Soundtrack) | Graeme Revell |
 | The Colour of Love | Celine Dion |
