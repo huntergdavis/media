@@ -46,6 +46,7 @@
 | Electric Ladyland | The Jimmie Hendrix Experience |
 | Empire Records the soundtrack | Various Artists |
 | Eternally Even | Jim James |
+| Eternia / End Credits (From Masters of the Universe) | Daniel Pemberton with Brian May and The Darkness |
 | Evermore | Taylor Swift |
 | Fallout: More Songs for the End of the World | Various Artists |
 | Farscape Original Television Series Soundtrack 20th Anniversary Edition | Subvision and Guy Cross |
