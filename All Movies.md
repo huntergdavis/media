@@ -552,6 +552,7 @@
 | Ice Princess | DVD |
 | Idiocracy | DVD |
 | If It's Tuesday it must be Belgium | DVD |
+| Ilsa Harem Keeper of the Oil Sheiks | 4K Blu-Ray |
 | IMAX Blue Planet | DVD |
 | IMAX Born to be Wild | DVD |
 | IMAX China The Panda Adventure | DVD |

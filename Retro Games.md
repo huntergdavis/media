@@ -33,6 +33,8 @@
 | Donkey Kong Bananaza | Yes | Yes | Nintendo Switch 2 |
 | Donkey Kong Country Returns | Yes | Yes | Wii |
 | Doom | Yes | Yes | Super Nintendo |
+| Doom 1 + 2 | yes | yes | Nintendo Switch |
+| Doom VFR | yes | yes | PS4 |
 | Dragon's Lair Trilogy Box Set | yes | yes | Nintendo Switch |
 | DragonBall Kart | no | no | N64 |
 | DragonBall Z Sparking Zero | Yes | Yes | Xbox Series |
@@ -86,6 +88,7 @@
 | Midnight Club | no | no | Game Boy Advance |
 | Midnight Club | no | no | Game Boy Advance |
 | Midway's Greatest Arcade Hits | no | no | Game Boy Advance |
+| Minecraft | yes | yes | Nintendo Switch |
 | Miss Spider's Tea Party | yes | yes | PS1 |
 | Missle Command | yes | yes | PS1 |
 | Namco Collection | no | no | N64 |
@@ -104,6 +107,7 @@
 | Rise of the Tomb Raider | Yes | Yes | Xbox 360 |
 | Roadblasters | yes | yes | Atari Lynx |
 | Scott Pilgrim vs the World Complete Edition | yes | yes | Nintendo Switch |
+| Screamride | yes | yes | Xbox One |
 | Sewer Shark | No | No | Sega CD |
 | Shantae | yes | yes | Nintendo Switch |
 | Shantae Advance: Risky Revolution | Yes | Yes | Nintendo Switch |
@@ -157,6 +161,7 @@
 | The Witcher 3: Wild Hunt | Yes | Yes | Xbox One |
 | Tiny Toon Adventures Buster Bunny Busts Loose | no | no | Super Nintendo |
 | Todd's Adventures in Slime World | no | no | Atari Lynx |
+| Tom Clancy'S The Division | yes | yes | Xbox One |
 | Tony Hawk's American Skateland | no | no | Game Boy Advance |
 | Tony Hawk's Pro Skater 2 | No | No | PS1 |
 | Total Eclipse | yes | yes | PS1 |
@@ -167,3 +172,4 @@
 | Wolfenstein: The New Order | Yes | Yes | Xbox One |
 | World Series Baseball 2k1 | yes | yes | Sega Dreamcast |
 | Worms World Party | Yes | Yes | PS1 |
+| WWE 2K Battlegrounds | yes | yes | Xbox One |
