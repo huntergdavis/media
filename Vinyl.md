@@ -37,6 +37,7 @@
 | Demon Knight (Music from and Inspired by the Motion Picture) | Various Artists |
 | Dookie | Green Day |
 | Double Fantasy | John Lennon |
+| Dragonball TV Original Soundtrack | Shunsuke Kikuchi |
 | Dreams on Toast | The Darkness |
 | Dylan and the Dead | Bob Dylan and The Grateful Dead |
 | Easter is Cancelled | The Darkness |
