@@ -13,6 +13,7 @@
 | Christina Aguilera : Genie Gets Her Wish | DVD |
 | Concert for George: A Tribute to George Harrison | DVD |
 | Cypress Hill: Still Smokin - The Ultimate Video Collection | DVD |
+| Dane Cook: Viscious Circle HBO | DVD |
 | Dave Matthews Band the Videos 1994-2001 | DVD |
 | Direct from Brooklyn Video Compilation | They Might Be Giants |
 | Dixie Chicks Top of the World Tour Live | DVD |
