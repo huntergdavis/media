@@ -120,6 +120,7 @@
 | Balls of Fury | DVD |
 | Band Slam | Blu-Ray |
 | Band Slam | DVD |
+| Bangkok Dangerous | DVD |
 | Baseketball | DVD |
 | Basic Instinct (Unrated Director's Cut) | DVD |
 | Batman and Batman Returns | DVD |
@@ -161,6 +162,7 @@
 | Birth of the Dragon | DVD |
 | Black Hawk Down | DVD |
 | Black Knight | DVD |
+| Black Mask | DVD |
 | Black Sheep | DVD |
 | Black X-mas | HD-DVD |
 | Blade | DVD |
@@ -187,6 +189,7 @@
 | Brave (Pixar) | Blu-Ray |
 | Bride Wars | DVD |
 | Bridesmaids | DVD |
+| Bridge to Terabithia | DVD |
 | Bring it On | DVD |
 | British Cinema Collection (Jeckyll and Hyde, The Serpent's Kiss, The Leading Man, The Old Curiosity Shop, Love and Rage, David Copperfield, Scrooge, Oliver Twist) | DVD |
 | Broken Flowers | DVD |
@@ -653,6 +656,7 @@
 | Kissing a Fool | DVD |
 | Kissing Jessica Stein | DVD |
 | Knock At The Cabin | Blu-Ray |
+| Knocked Up | HD-DVD |
 | Knowing | DVD |
 | Kong Skull Island | DVD |
 | Kull the Conqueror | Blu-Ray |
@@ -821,6 +825,7 @@
 | Now You See Me Extended Edition | Blu-Ray |
 | O Brother Where Art Thou? | DVD |
 | Oblivion | DVD |
+| Ocean's 13 | HD-DVD |
 | Ocean's Eleven | DVD |
 | Ocean's Thirteen | DVD |
 | Ocean's Twelve | DVD |
@@ -863,6 +868,7 @@
 | Pet Cemetery (Steven King) | DVD |
 | Pete's Dragon | DVD |
 | Peter Pan (2004) | Blu-ray |
+| Peter Pan Anniversary Edition | DVD |
 | Peter Pan Live! | DVD |
 | Phantom Thread | DVD |
 | Pi and Requiem for a Dream | DVD |
@@ -980,6 +986,7 @@
 | Scoop | DVD |
 | Scott Pilgrem vs the World | DVD |
 | Scott Pilgrim versus the world | VHS |
+| Scott Pilgrim Vs The World | Blu-Ray |
 | Scream | DVD |
 | Scrooged | DVD |
 | Season of the Witch | Blu-Raty |
@@ -1136,6 +1143,7 @@
 | The 10th Kingdom | DVD |
 | The 13th Warrior | DVD |
 | The 36th Chamber of Shaolin | DVD |
+| The 40 Year Old Virgin | HD-DVD |
 | The 40 Year Old Virgin, Knocked Up, and Forgetting Sarah Marshall | DVD |
 | The 41-year-old virgin who knocked up Sarah Marshall and felt superbad. | Blu-Ray |
 | The 5th Wave | DVD |
@@ -1174,6 +1182,7 @@
 | The Brady Bunch Movie | DVD |
 | The Breakfast Club | DVD |
 | The Butterfly Effect | DVD |
+| The Cabin In The Woods | Blu-Ray |
 | The Cable Guy | DVD |
 | The Cannonball Run | DVD |
 | The Care Bears Movie | DVD |

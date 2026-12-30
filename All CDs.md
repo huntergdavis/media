@@ -10,6 +10,7 @@
 | ...And Out Come The Wolves | Rancid |
 | 10 Things I Hate About You (Music From The Motion Picture) | Various |
 | 101.9 The Mix: Mixclusives - Unique Performances From Mix Artists | Various |
+| 103.7FM The Mountain on the mountain 7 | Various Artists |
 | 12 Disney Favorites Doggone Fun Songs | Various |
 | 1989 (Taylor's Version) | Taylor Swift |
 | 1989 (Taylor's Version) | Taylor Swift |
@@ -27,6 +28,7 @@
 | 8-Bit Guy Soundtrack Vol 1 | Various |
 | 90s Girls Night Out | Various |
 | 90s Movie Hits Collected | Various |
+| A Christmas Carol | Patrick Stewart |
 | A Christmas Together | John Denver & The Muppets |
 | A Hangover You Don't Deserve | Bowling For Soup |
 | A Hard Day's Night | The Beatles |
@@ -110,6 +112,7 @@
 | Born On A Pirate Ship | Barenaked Ladies |
 | Born To Die | Lana Del Rey |
 | Born To Die (The Paradise Edition) | Lana Del Rey |
+| Boys on The Side Original Soundtrack Album | Various Artists |
 | Brave And Crazy | Melissa Etheridge |
 | Bringing Down The Horse | The Wallflowers |
 | Britney | Britney Spears |
@@ -267,6 +270,7 @@
 | Hackers (Original Motion Picture Soundtrack) | Various |
 | Hamilton Original Broadway Cast Recording | Various |
 | Hangin' Tough | New Kids On The Block |
+| Harmful if Swallowed | Dane Cook |
 | Harry Potter And The Chamber Of Secrets (Music From And Inspired By The Motion Picture) | John Williams (4) |
 | Harry Potter And The Prisoner Of Azkaban (Original Motion Picture Soundtrack) | John Williams (4) |
 | Haunted | Poe |
@@ -351,6 +355,7 @@
 | Mandy Moore | Mandy Moore |
 | Mario and Chill | Helynt |
 | Mario and Chill | Helynt |
+| Massive Attack Collected | Massive Attack |
 | Mayhem | Lady Gaga |
 | Mean Girls, Music From The Motion Picture | Various |
 | Medusa | Annie Lennox |
@@ -379,6 +384,7 @@
 | MTV Unplugged | Alice In Chains |
 | MTV Unplugged EP | Mariah Carey |
 | MTV's Amp 2 | Various |
+| Music | Madonna |
 | Music For Little Hipsters | Various |
 | Music For The Jilted Generation | The Prodigy |
 | Music From And Inspired By The Motion Picture Avengers Assemble | Various |
@@ -482,6 +488,7 @@
 | Ren & Stimpy - Radio Daze | Ren & Stimpy (2) |
 | Rent - Original Broadway Cast Recording | Jonathan Larson |
 | Reputation | Taylor Swift |
+| Retaliation | Dane Cook |
 | Revamped | Demi Lovato |
 | Revival | Selena Gomez |
 | Revolver | The Beatles |
@@ -590,10 +597,12 @@
 | That Thing You Do! - Original Motion Picture Soundtrack | Various |
 | The All-Time Greatest Hits Of Roy Orbison | Roy Orbison |
 | The Animaniacs Go Hollywood | Animaniacs |
+| The B-52's | The B-52's |
 | The Beatles | The Beatles |
 | The Bedlam In Goliath | The Mars Volta |
 | The Best Of Arlo Guthrie | Arlo Guthrie |
 | The Best of Hanna Barbara Tunes from the Toons | Various |
+| The Best of the Doobies Volume 2 | The Doobie Brothers |
 | The Best of the Great Girl Singers | Various |
 | The Best Of: Skeletons From The Closet | The Grateful Dead |
 | The Best Tracks From The Best Albums Of 1998 | Various |
@@ -618,8 +627,10 @@
 | The E.N.D | Black Eyed Peas |
 | The Early Beatles | The Beatles |
 | The Ego Has Landed | Robbie Williams |
+| The Ego Has Landed | Robbie Williams |
 | The Essential Clash | The Clash |
 | The Essential Electric Light Orchestra | Electric Light Orchestra |
+| The Essential John Denver | John Denver |
 | The Fame Monster | Lady Gaga |
 | The Full Monty | Various |
 | The Gift Of Game | Crazy Town |
